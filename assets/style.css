@@ -1,0 +1,88 @@
+/* ── Base ─────────────────────────────────────────────────────────────────── */
+#MainMenu, footer, header { visibility: hidden; }
+.block-container { padding: 2rem 2rem !important; max-width: 100% !important; }
+
+/* ── Sidebar ─────────────────────────────────────────────────────────────── */
+[data-testid="stSidebar"] { background: #13151f !important; border-right: 1px solid #2a2d3e; }
+[data-testid="stSidebar"] > div:first-child { padding: 1.5rem 1rem; }
+
+.sidebar-logo { display: flex; align-items: center; gap: 10px; padding: 0 0 1.5rem 0; border-bottom: 1px solid #2a2d3e; margin-bottom: 1rem; }
+.logo-icon { font-size: 22px; width: 38px; height: 38px; background: #1a56db; border-radius: 10px; display: flex; align-items: center; justify-content: center; }
+.logo-text { font-size: 16px; font-weight: 600; color: #ffffff !important; letter-spacing: -0.3px; }
+
+.nav-section { font-size: 10px !important; font-weight: 600 !important; letter-spacing: 0.08em !important; color: #555b7a !important; margin: 1rem 0 0.4rem 0.5rem !important; }
+.nav-footer { font-size: 11px !important; color: #2a2d3e !important; text-align: center; margin-top: 1rem !important; }
+
+[data-testid="stSidebar"] a[data-testid="stPageLink-NavLink"] { border-radius: 8px; padding: 8px 10px; font-size: 14px; color: #8b92b3 !important; margin-bottom: 2px; }
+[data-testid="stSidebar"] a[data-testid="stPageLink-NavLink"]:hover { background: #1e2130 !important; color: #ffffff !important; }
+[data-testid="stSidebar"] a[data-testid="stPageLink-NavLink"][aria-current="page"] { background: #1a2a4a !important; color: #4d9fff !important; font-weight: 600; }
+
+/* ── Page Header ─────────────────────────────────────────────────────────── */
+.page-header { margin-bottom: 1.5rem; }
+.page-title { font-size: 24px !important; font-weight: 700 !important; color: #ffffff !important; margin: 0 0 4px 0 !important; }
+.page-subtitle { font-size: 14px !important; color: #8b92b3 !important; margin: 0 !important; }
+
+/* ── Metric Cards ────────────────────────────────────────────────────────── */
+.metric-card { background: #1e2130; border: 1px solid #2a2d3e; border-radius: 12px; padding: 18px 20px; }
+.metric-label { font-size: 12px !important; color: #8b92b3 !important; margin: 0 0 6px 0 !important; font-weight: 500 !important; }
+.metric-value { font-size: 28px !important; font-weight: 700 !important; color: #ffffff !important; margin: 0 0 4px 0 !important; line-height: 1.2 !important; }
+.metric-delta { font-size: 12px !important; margin: 0 !important; font-weight: 500 !important; }
+.metric-delta.positive { color: #34d399 !important; }
+.metric-delta.info     { color: #60a5fa !important; }
+.metric-delta.warning  { color: #fbbf24 !important; }
+.metric-delta.danger   { color: #f87171 !important; }
+
+/* ── Cards ───────────────────────────────────────────────────────────────── */
+.card { background: #1e2130; border: 1px solid #2a2d3e; border-radius: 12px; padding: 20px; }
+.card-title { font-size: 14px !important; font-weight: 600 !important; color: #ffffff !important; margin: 0 0 16px 0 !important; padding-bottom: 10px !important; border-bottom: 1px solid #2a2d3e !important; }
+
+/* ── Internship Rows ─────────────────────────────────────────────────────── */
+.internship-row { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid #2a2d3e; }
+.internship-row:last-child { border-bottom: none; }
+.company-logo { width: 36px; height: 36px; border-radius: 9px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; flex-shrink: 0; }
+.cl-green  { background: #064e3b; color: #34d399; }
+.cl-blue   { background: #1e3a5f; color: #60a5fa; }
+.cl-purple { background: #2e1065; color: #a78bfa; }
+.cl-amber  { background: #451a03; color: #fbbf24; }
+.int-info { flex: 1; min-width: 0; }
+.int-name { font-size: 13px !important; font-weight: 600 !important; color: #ffffff !important; margin: 0 0 2px 0 !important; }
+.int-loc  { font-size: 11px !important; color: #555b7a !important; margin: 0 !important; }
+
+/* ── Badges ──────────────────────────────────────────────────────────────── */
+.badge { font-size: 11px; padding: 4px 10px; border-radius: 20px; font-weight: 600; white-space: nowrap; flex-shrink: 0; }
+.badge-success { background: #064e3b; color: #34d399; }
+.badge-info    { background: #1e3a5f; color: #60a5fa; }
+.badge-purple  { background: #2e1065; color: #a78bfa; }
+.badge-warning { background: #451a03; color: #fbbf24; }
+.badge-danger  { background: #450a0a; color: #f87171; }
+
+/* ── Skill Bars ──────────────────────────────────────────────────────────── */
+.skill-row { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.skill-row:last-child { margin-bottom: 0; }
+.skill-name { font-size: 12px !important; color: #8b92b3 !important; width: 110px; flex-shrink: 0; }
+.skill-bar-bg { flex: 1; height: 7px; background: #2a2d3e; border-radius: 4px; overflow: hidden; }
+.skill-bar { height: 100%; border-radius: 4px; }
+.skill-pct { font-size: 12px !important; color: #ffffff !important; font-weight: 600 !important; width: 32px; text-align: right; }
+
+/* ── Quick Actions ───────────────────────────────────────────────────────── */
+.action-btn { display: flex; align-items: center; gap: 10px; padding: 11px 14px; border: 1px solid #2a2d3e; border-radius: 9px; font-size: 13px; color: #8b92b3; text-decoration: none !important; background: #13151f; margin-bottom: 8px; cursor: pointer; }
+.action-btn:hover { background: #1a2a4a; border-color: #1a56db; color: #60a5fa; }
+
+/* ── Activity Feed ───────────────────────────────────────────────────────── */
+.activity-row { display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px solid #2a2d3e; align-items: flex-start; }
+.activity-row:last-child { border-bottom: none; }
+.activity-dot { width: 9px; height: 9px; border-radius: 50%; margin-top: 5px; flex-shrink: 0; }
+.activity-text { font-size: 13px !important; color: #c8cce0 !important; margin: 0 0 2px 0 !important; line-height: 1.4 !important; }
+.activity-time { font-size: 11px !important; color: #555b7a !important; margin: 0 !important; }
+
+/* ── Cleanup ─────────────────────────────────────────────────────────────── */
+.stMarkdown p { margin: 0; }
+div[data-testid="column"] { padding: 0 6px !important; }
+div[data-testid="column"]:first-child { padding-left: 0 !important; }
+div[data-testid="column"]:last-child  { padding-right: 0 !important; }
+
+/* ── Sub-page shared ─────────────────────────────────────────────────────── */
+.section-header { font-size: 20px; font-weight: 700; color: #ffffff; margin-bottom: 4px; }
+.section-subtext { font-size: 13px; color: #8b92b3; margin-bottom: 1.5rem; }
+.info-box { background: #1e3a5f; border: 1px solid #1a56db; border-radius: 10px; padding: 14px 16px; font-size: 13px; color: #60a5fa; margin-bottom: 1rem; }
+.success-box { background: #064e3b; border: 1px solid #34d399; border-radius: 10px; padding: 14px 16px; font-size: 13px; color: #34d399; margin-bottom: 1rem; }
